@@ -1,4 +1,4 @@
-DarkWaterAPI provides an easier way to create a connection to Postgresql. To do this, you need to make a class that inherits from Postgresql. JOOQ is used to communicate with Postgresql
+MineCore provides an easier way to create a connection to Postgresql. To do this, you need to make a class that inherits from Postgresql. JOOQ is used to communicate with Postgresql
 
 ```java
 import kiinse.me.plugins.minecore.api.MineCorePlugin;
