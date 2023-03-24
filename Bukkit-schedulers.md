@@ -1,6 +1,6 @@
 ## Create scheduler
 
-DarkWaterAPI provides a convenient Bukkit Scheduler control.
+MineCore provides a convenient Bukkit Scheduler control.
 Each scheduler must have its own class inherited from Scheduler.
 
 ```java
