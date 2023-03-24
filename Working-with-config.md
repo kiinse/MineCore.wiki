@@ -35,4 +35,4 @@ To check the version, add the line "config.version: (int) version" to the config
 
 If, when starting a newer version of the plugin, where the config version is higher than the one that was created earlier by the user, a message about this will be displayed in the console and a new version of the config will be created, and the old file will be renamed to "config.old.yml".
 
-This check also applies to all Yaml files if they are handled through the "kiinse.plugins.api.darkwaterapi.files.filemanager.YamlFile" class.
+This check also applies to all Yaml files if they are handled through the "kiinse.me.plugins.minecore.api.files.filemanager.YamlFile" class.
