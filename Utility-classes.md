@@ -1,0 +1,7 @@
+| Class                                                                           | Description                                   |
+|---------------------------------------------------------------------------------|-----------------------------------------------|
+| [MineUtils (Static methods)](https://github.com/kiinse/MineCore/blob/master/lib/src/main/kotlin/kiinse/me/plugins/minecore/lib/utilities/MineUtils.kt)                                                  | Various utilities                             |
+| [MinePlayerUtils (Static methods)](https://github.com/kiinse/MineCore/blob/master/lib/src/main/kotlin/kiinse/me/plugins/minecore/lib/utilities/MinePlayerUtils.kt)                                            | Utilities for working with the Player class   |
+| [MineVersionUtils (Static methods)](https://github.com/kiinse/MineCore/blob/master/lib/src/main/kotlin/kiinse/me/plugins/minecore/lib/utilities/MineVersionUtils.kt)                                           | Utilities for working with versions           |
+| [ItemStackUtils itemstackUtils = new MineItemUtils(MineCorePlugin)](https://github.com/kiinse/MineCore/blob/master/lib/src/main/kotlin/kiinse/me/plugins/minecore/lib/utilities/MineItemUtils.kt)      | Utilities for working with ItemStack          |
+| [RSAMineCore rsa = new MineRSA()](https://github.com/kiinse/MineCore/blob/master/lib/src/main/kotlin/kiinse/me/plugins/minecore/lib/utilities/cryptography/MineRSA.kt)                                            | Easy work with RSA                            |
