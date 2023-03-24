@@ -13,7 +13,7 @@ To connect MineCore to the plugin via Maven, you need to write the following in 
 <dependencies>
   <dependency>
     <groupId>kiinse.me.plugins.minecore</groupId>
-    <artifactId>minecore-core</artifactId>
+    <artifactId>minecore-lib</artifactId>
     <version>ENTER_VERSION_HERE</version>
     <scope>provided</scope>
   </dependency>
@@ -30,6 +30,6 @@ To connect MineCore to the plugin via Maven, you need to write the following in 
 }
 
 dependencies {
-    compileOnly 'kiinse.me.plugins.minecore:minecore-core:ENTER_VERSION_HERE'
+    compileOnly 'kiinse.me.plugins.minecore:minecore-lib:ENTER_VERSION_HERE'
 }
 ```
