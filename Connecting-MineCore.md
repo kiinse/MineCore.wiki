@@ -13,7 +13,7 @@ To connect MineCore to the plugin via Maven, you need to write the following in 
 <dependencies>
   <dependency>
     <groupId>kiinse.me.plugins.minecore</groupId>
-    <artifactId>minecore-lib</artifactId>
+    <artifactId>lib</artifactId>
     <version>ENTER_VERSION_HERE</version>
     <scope>provided</scope>
   </dependency>
@@ -23,13 +23,13 @@ To connect MineCore to the plugin via Maven, you need to write the following in 
 ### Gradle
 
 ```groovy
- repositories {
+repositories {
     maven {
         url "https://repo.kiinse.me/releases"
     }
 }
 
 dependencies {
-    compileOnly 'kiinse.me.plugins.minecore:minecore-lib:ENTER_VERSION_HERE'
+    compileOnly 'kiinse.me.plugins.minecore:lib:ENTER_VERSION_HERE'
 }
 ```
