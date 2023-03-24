@@ -1,4 +1,4 @@
-DarkWaterAPI has two classes "JsonFile" and "YamlFile" inherited from "FilesManager", which allow you to more conveniently work with the corresponding files.
+MineCore has two classes "JsonFile" and "YamlFile" inherited from "FilesManager", which allow you to more conveniently work with the corresponding files.
 
 ## Get json from file example
 
